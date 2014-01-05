@@ -1,1 +1,0 @@
-For full documentation and more information please see http://www.mock-server.com/
