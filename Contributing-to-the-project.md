@@ -14,7 +14,7 @@ First create your own [fork](https://github.com/jamesdbloom/mockserver/fork).
 
 Then
 ```
-git clone https://github.com/<your_user_id>/jamesdbloom.git
+git clone https://github.com/<your_user_id>/mockserver.git
 cd jamesdbloom
 ```
 
