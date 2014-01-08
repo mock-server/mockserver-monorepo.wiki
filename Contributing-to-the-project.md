@@ -5,7 +5,7 @@ Pull requests are always welcome and appreciated, however, we do ask that you fo
 
 Build Requirements
 ------------------
- * Java 1.7 or higher
+ * [Java 1.7](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html) or higher
  * [Maven 3](http://maven.apache.org/download.cgi)
 
 Getting the project on your system
