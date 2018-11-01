@@ -7,7 +7,6 @@ Build Requirements
 ------------------
  * [Java 1.7](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html) or higher
  * [Maven 3](http://maven.apache.org/download.cgi)
- * [Ruby](https://rvm.io/rvm/install)
 
 Getting the project on your system
 ----------------------------------
@@ -16,17 +15,11 @@ First create your own [fork](https://github.com/jamesdbloom/mockserver/fork).
 Then
 ```
 git clone https://github.com/<your_user_id>/mockserver.git
-cd jamesdbloom
-```
-
-Install the git hooks
----------------------
-```
-./git-hooks/setup-git-hooks
+cd mockserver
 ```
 
 Run the maven build
 -------------------
 ```
-mvn clean install
+./mvnw clean install
 ```
